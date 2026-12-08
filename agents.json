@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-08",
+  "maintainedBy": "WDHaul (https://wdhaul.com)",
+  "notes": "Clean, zero-affiliate Weidian URL templates for 16 live-verified active shopping and freight-forwarding agents. Shut-down or disrupted platforms are intentionally excluded.",
+  "placeholders": {
+    "WEIDIAN_ITEM_ID": "Numeric Weidian itemID (6–20 digits)",
+    "WEIDIAN_SOURCE_URL": "URL-encoded https://weidian.com/item.html?itemID={id}",
+    "ENCODED_SOURCE_URL": "Double URL-encoded Weidian item URL (used by hash-routed SPAs)"
+  },
+  "directAgents": [
+    {
+      "key": "kakobuy",
+      "name": "KakoBuy",
+      "site": "https://www.kakobuy.com",
+      "mode": "direct",
+      "template": "https://item2.kakobuy.com/item/details?url=WEIDIAN_SOURCE_URL",
+      "aliases": [
+        "https://www.kakobuy.com/item/details?url=WEIDIAN_SOURCE_URL"
+      ]
+    },
+    {
+      "key": "superbuy",
+      "name": "Superbuy",
+      "site": "https://www.superbuy.com",
+      "mode": "direct",
+      "template": "https://www.superbuy.com/en/page/buy?from=search-input&url=WEIDIAN_SOURCE_URL",
+      "aliases": [
+        "https://www.superbuy.com/en/page/buy/?url=WEIDIAN_SOURCE_URL"
+      ]
+    },
+    {
+      "key": "cssbuy",
+      "name": "CSSBuy",
+      "site": "https://www.cssbuy.com",
+      "mode": "direct",
+      "template": "https://www.cssbuy.com/shop/goodsDetail?type=micro&id=WEIDIAN_ITEM_ID",
+      "aliases": [
+        "https://www.cssbuy.com/item-micro-WEIDIAN_ITEM_ID.html"
+      ]
+    },
+    {
+      "key": "sugargoo",
+      "name": "Sugargoo",
+      "site": "https://www.sugargoo.com",
+      "mode": "direct",
+      "template": "https://www.sugargoo.com/products?productLink=WEIDIAN_SOURCE_URL",
+      "aliases": [
+        "https://www.sugargoo.com/#/home/productDetail?productLink=ENCODED_SOURCE_URL"
+      ]
+    },
+    {
+      "key": "oopbuy",
+      "name": "OOPBuy",
+      "site": "https://oopbuy.com",
+      "mode": "direct",
+      "template": "https://oopbuy.com/product/weidian/WEIDIAN_ITEM_ID",
+      "aliases": [
+        "https://m.oopbuy.com/pages/goods/details?channelId=weidian&spuNo=WEIDIAN_ITEM_ID"
+      ]
+    },
+    {
+      "key": "litbuy",
+      "name": "LitBuy",
+      "site": "https://litbuy.com",
+      "mode": "direct",
+      "template": "https://litbuy.com/product/2/WEIDIAN_ITEM_ID",
+      "aliases": []
+    },
+    {
+      "key": "usfans",
+      "name": "USFans",
+      "site": "https://usfans.com",
+      "mode": "direct",
+      "template": "https://usfans.com/product/3/WEIDIAN_ITEM_ID",
+      "aliases": []
+    },
+    {
+      "key": "hipobuy",
+      "name": "HipoBuy",
+      "site": "https://hipobuy.com",
+      "mode": "direct",
+      "template": "https://hipobuy.com/product/weidian/WEIDIAN_ITEM_ID",
+      "aliases": [
+        "https://hipobuy.com/pages/goods/details?channelId=weidian&spuNo=WEIDIAN_ITEM_ID"
+      ]
+    },
+    {
+      "key": "joyagoo",
+      "name": "JoyaGoo",
+      "site": "https://joyagoo.com",
+      "mode": "direct",
+      "template": "https://joyagoo.com/product?id=WEIDIAN_ITEM_ID&platform=WEIDIAN",
+      "aliases": []
+    },
+    {
+      "key": "fishgoo",
+      "name": "Fishgoo",
+      "site": "https://www.fishgoo.com",
+      "mode": "direct",
+      "template": "https://www.fishgoo.com/#/product?productLink=ENCODED_SOURCE_URL",
+      "aliases": []
+    },
+    {
+      "key": "lovegobuy",
+      "name": "LoveGoBuy",
+      "site": "https://www.lovegobuy.com",
+      "mode": "direct",
+      "template": "https://www.lovegobuy.com/product?id=WEIDIAN_ITEM_ID&shop_type=weidian",
+      "aliases": []
+    },
+    {
+      "key": "fansbuy",
+      "name": "FansBuy",
+      "site": "https://fansbuy.com",
+      "mode": "direct",
+      "template": "https://fansbuy.com/item-micro-WEIDIAN_ITEM_ID.html",
+      "aliases": []
+    },
+    {
+      "key": "pikobuy",
+      "name": "PikoBuy",
+      "site": "https://www.pikobuy.com",
+      "mode": "direct",
+      "template": "https://www.pikobuy.com/product/detail?productUrl=WEIDIAN_SOURCE_URL",
+      "aliases": []
+    },
+    {
+      "key": "zentbuy",
+      "name": "ZentBuy",
+      "site": "https://www.zentbuy.com",
+      "mode": "direct",
+      "template": "https://www.zentbuy.com/products/details?id=WEIDIAN_ITEM_ID&channel=WEIDIAN",
+      "aliases": []
+    }
+  ],
+  "pasteAgents": [
+    {
+      "key": "mycnbox",
+      "name": "MyCNBox",
+      "site": "https://www.mycnbox.com",
+      "mode": "paste",
+      "template": "https://www.mycnbox.com/goodsDetail?mallType=weidian&itemId=WEIDIAN_ITEM_ID",
+      "aliases": [
+        "https://m.mycnbox.com/pages/productDetail/index?mallType=weidian&itemId=WEIDIAN_ITEM_ID"
+      ]
+    },
+    {
+      "key": "basetao",
+      "name": "BaseTao",
+      "site": "https://www.basetao.com",
+      "mode": "paste",
+      "template": null,
+      "aliases": []
+    }
+  ]
+}

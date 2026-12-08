@@ -1,0 +1,35 @@
+{
+  "name": "weidian-agent-url-spec",
+  "version": "1.0.0",
+  "description": "Clean, zero-affiliate Weidian URL specification and parser/converter for 16 active China shopping agents.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    },
+    "./agents.json": "./agents.json"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "weidian",
+    "shopping-agent",
+    "link-converter",
+    "kakobuy",
+    "superbuy",
+    "oopbuy",
+    "cssbuy",
+    "sugargoo",
+    "joyagoo",
+    "usfans",
+    "litbuy"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
